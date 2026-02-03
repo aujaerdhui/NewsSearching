@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+feedparser
+requests
+beautifulsoup4
+cachetools
